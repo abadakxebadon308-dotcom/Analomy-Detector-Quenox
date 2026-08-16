@@ -1,4 +1,4 @@
-# Analomy-Detector-Quenox
+# Analomy-Detector.
 In simple terms, an Anomaly Detector is like a super alert digital security guard. Unlike a regular antivirus (which only looks for known viruses already on a 'blacklist'), an anomaly detector learns how your system behaves on a normal day and sends an immediate alert as soon as something out of the ordinary happens.
   -Hardware tools.
 An arduino UNO R3.
@@ -9,7 +9,8 @@ Four replacement cables.
 An ultrasonic sensor.
 An protoboard.
   -Software Tools.
-Visual code Studios.
+Visual code Studios.<img width="425" height="581" alt="Screenshot 2026-07-19 173733" src="https://github.com/user-attachments/assets/f51c27ea-02f5-4d9d-a887-afe49cb64258" />
+
 Python.
 Arduino IDE.
 C/C++, C/C++ Devtools, C/C++ Extension packs, C/C++ themes.
