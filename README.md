@@ -127,3 +127,4 @@ void loop() {
   }
   
   delay(200); // Pausa entre lecturas..
+VIDEO:https://youtu.be/c8PkYiKpdaE.
